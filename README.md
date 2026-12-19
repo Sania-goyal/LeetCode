@@ -221,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2540-minimum-common-value](https://github.com/Sania-goyal/LeetCode/tree/master/2540-minimum-common-value) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/Sania-goyal/LeetCode/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
